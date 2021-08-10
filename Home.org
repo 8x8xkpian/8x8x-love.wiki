@@ -1,3 +1,2 @@
-请移步至最新发布页  https://github.com/8iosafri/kanpian
-
+[[https://github.com/8iosafri/kanpian][请移步至最新发布页  https://github.com/8iosafri/kanpian]]
 
